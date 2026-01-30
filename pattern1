@@ -18,3 +18,17 @@ class Solution {
         sol.pattern1(5);
     }
 }
+
+OUTPUT: 
+* * 
+* * 
+* * * 
+* * * 
+* * * 
+* * * * * 
+* * * * * 
+* * * * * 
+* * * * * 
+* * * * * 
+
+=== Code Execution Successful ===
