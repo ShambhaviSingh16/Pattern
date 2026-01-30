@@ -1,1 +1,1 @@
-# Pattern
+# Pattern problems with solutions
