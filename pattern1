@@ -1,0 +1,20 @@
+class Solution {
+    // Function to print a square pattern of stars
+    public void pattern1(int N) {
+        for (int i = 1; i <= N; i++) {
+            for (int j = 1; j <= N; j++) {
+                System.out.print("* ");
+            }
+            System.out.println();
+        }
+    }
+
+    public static void main(String[] args) {
+        Solution sol = new Solution();
+        // int N = 5; 
+     //sol.pattern1(N); // Call the function to print the pattern
+        sol.pattern1(2); 
+        sol.pattern1(3);
+        sol.pattern1(5);
+    }
+}
