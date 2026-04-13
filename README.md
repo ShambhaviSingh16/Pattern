@@ -1,3 +1,3 @@
 # Pattern problems with solutions
 
-Solving pattern based question 
+Solving pattern based question.
